@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="BorderAlgorithm.vcxproj" Id="500178c3-cb2e-40f7-b083-06f4935945f0" />
+</Solution>
